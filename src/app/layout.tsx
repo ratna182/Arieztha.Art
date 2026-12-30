@@ -6,15 +6,13 @@ import MotionProvider from "@/components/MotionProvider";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Analytics from "@/components/Analytics";
+import { malamFonts } from "@/lib/fonts";
 import { rootMetadata } from "@/lib/seo";
 
 export const metadata = rootMetadata;
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#05091c" },
-  ],
+  themeColor: "#0b1729",
 };
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -36,7 +34,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="id" suppressHydrationWarning>
-      <body className={`${plusJakarta.variable} ${lora.variable} font-sans`}>
+      <body className={`${plusJakarta.variable} ${lora.variable} ${malamFonts} font-sans`}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <MotionProvider>
             <a
