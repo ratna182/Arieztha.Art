@@ -18,8 +18,8 @@
   --color-night-900: #0a1128;
   --color-night-950: #05091c;
 
-  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-lora), ui-serif, Georgia, serif;
+  --font-sans: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-caslon-display), ui-serif, Georgia, serif;
 
   --text-hero: clamp(2.25rem, 1.25rem + 4vw, 4.75rem);
   --text-hero--line-height: 1.04;
@@ -72,7 +72,9 @@ html {
 }
 
 body {
-  @apply bg-white text-neutral-800 antialiased dark:bg-night-950 dark:text-neutral-200;
+  @apply antialiased;
+  background: #f7f2ed;
+  color: #17191e;
 }
 
 html.dark {

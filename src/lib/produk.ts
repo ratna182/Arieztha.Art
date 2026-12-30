@@ -1,8 +1,9 @@
 /**
- * DAFTAR PRODUK HALAMAN DEPAN
+ * DAFTAR PRODUK (Beranda, Cetak Yasin, Portofolio, Tentang)
  *
  * Menambah tema sampul: salin satu blok di TEMA_SAMPUL, ganti isinya.
- * Menambah produk lain: salin satu blok di PRODUK_LAIN, ganti isinya.
+ * Menambah kategori: salin satu blok di PRODUK. Menambah jenis cetakan:
+ * tambahkan namanya ke `isi`.
  * Tampilan menyesuaikan sendiri dengan jumlah produk.
  *
  * Foto bersifat opsional. Simpan file di folder public/produk, lalu isi
@@ -80,39 +81,90 @@ export const TEMA_SAMPUL: TemaSampul[] = [
   },
 ];
 
-export interface ProdukLain {
+export interface Produk {
   nama: string;
-  keterangan: string;
+  /** Jenis cetakan di dalam kategori ini. */
+  isi: string[];
   /** Halaman detail. Bila kosong, produk membuka WhatsApp. */
   href?: string;
   foto?: string;
 }
 
-export const PRODUK_LAIN: ProdukLain[] = [
+export const PRODUK: Produk[] = [
   {
-    nama: "Nota & kwitansi",
-    keterangan: "2 atau 3 rangkap, dengan logo dan nomor seri",
+    nama: "Dokumen Bisnis",
+    isi: [
+      "Nota",
+      "Bon",
+      "Kwitansi",
+      "Faktur",
+      "Surat Jalan",
+      "Kop Surat",
+      "Kartu Iuran",
+    ],
     href: "/cetak-nota",
   },
   {
-    nama: "Undangan & brosur",
-    keterangan: "Undangan, brosur, tiket, voucher",
+    nama: "Buku Yasin",
+    isi: [
+      "Custom Soft Cover",
+      "Custom Hard Cover",
+    ],
+    href: "/cetak-yasin",
   },
   {
-    nama: "Stempel & plat",
-    keterangan: "Stempel, plat stenlis dan kuningan, plang nama",
+    nama: "Stempel & Plat",
+    isi: [
+      "Stempel",
+      "Plat Stenlis/Kuningan",
+      "Plang Nama/Merk",
+    ],
   },
   {
-    nama: "Kartu nama & ID card",
-    keterangan: "Lanyard, name tag, amplop",
+    nama: "Identitas & Aksesoris",
+    isi: [
+      "Kartu Nama",
+      "ID Card Custom",
+      "Lanyard",
+      "Name Tag/Nama Dada",
+      "Amplop",
+    ],
   },
   {
-    nama: "Spanduk & banner",
-    keterangan: "X banner, roll up, bendera, umbul-umbul, neon box",
+    nama: "Merchandise Custom",
+    isi: [
+      "Mug Custom",
+      "Pin Custom",
+      "Gantungan Kunci",
+      "Medali",
+    ],
   },
   {
-    nama: "Mug, pin, medali",
-    keterangan: "Gantungan kunci dan stiker cutting",
+    nama: "Promosi & Signage",
+    isi: [
+      "X Banner",
+      "Roll Up Banner",
+      "Cetak Spanduk",
+      "Bendera",
+      "Umbul-umbul",
+      "Neon Box",
+      "Plakat",
+    ],
+  },
+  {
+    nama: "Cetak Acara & Undangan",
+    isi: [
+      "Cetak Undangan",
+      "Brosur",
+      "Tiket/Voucher",
+      "Digital Print",
+    ],
+  },
+  {
+    nama: "Stiker",
+    isi: [
+      "Stiker Cutting Custom",
+    ],
   },
 ];
 

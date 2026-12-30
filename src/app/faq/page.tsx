@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
-import WaButton from "@/components/WaButton";
+import TombolWa from "@/components/malam/TombolWa";
+import { DaftarTanya } from "@/components/malam/Bersama";
+import h from "@/components/malam/halaman.module.css";
+import s from "@/components/malam/malam.module.css";
 import JsonLd from "@/components/JsonLd";
 import { pageMetadata } from "@/lib/seo";
 import {
@@ -80,50 +83,27 @@ export function generateMetadata(): Metadata {
 
 export default function FaqPage() {
   return (
-    <main id="main" className="bg-white dark:bg-night-950">
+    <main id="main" className={`${s.malam} ${h.halaman}`}>
       <PageIntro
-        eyebrow="Pertanyaan umum"
         title="FAQ Cetak Yasin, Nota, dan Kwitansi"
         description="Jawaban singkat untuk pertanyaan yang paling sering masuk. Jika yang Anda cari belum ada di sini, kirim pertanyaannya melalui WhatsApp."
         crumbs={CRUMBS}
       >
-        <WaButton className="px-6 py-3.5 text-base">Tanya via WhatsApp</WaButton>
+        <div className={h.aksi}>
+          <TombolWa>Tanya via WhatsApp</TombolWa>
+        </div>
       </PageIntro>
 
-      <section className="py-14 sm:py-16">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6">
-          <div className="divide-y divide-sky-100 rounded-2xl border border-sky-100 bg-white dark:divide-white/10 dark:border-white/10 dark:bg-night-900">
-            {FAQS.map((faq) => (
-              <details key={faq.question} className="group px-5 py-4">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-sky-800 marker:content-none dark:text-sky-100">
-                  {faq.question}
-                  <span
-                    aria-hidden="true"
-                    className="text-sky-500 transition-transform group-open:rotate-45"
-                  >
-                    +
-                  </span>
-                </summary>
-                <p className="mt-3 text-sm leading-relaxed text-neutral-700 dark:text-neutral-300">
-                  {faq.answer}
-                </p>
-              </details>
-            ))}
-          </div>
-
-          <div className="mt-8 rounded-2xl bg-sky-50 p-5 text-sm leading-relaxed text-neutral-700 dark:bg-white/5 dark:text-neutral-300">
-            <p>
-              Masih ada pertanyaan? Lihat juga{" "}
-              <Link
-                href="/cara-pesan"
-                className="font-semibold text-sky-700 underline underline-offset-2 dark:text-sky-300"
-              >
-                panduan cara pesan
-              </Link>{" "}
-              atau langsung hubungi kami di {BUSINESS.phoneDisplay}.
-            </p>
-          </div>
+      <section className={`${h.bagian} ${h.dua}`}>
+        <div>
+          <h2>Masih ada pertanyaan?</h2>
+          <p>
+            Lihat juga <Link href="/cara-pesan" className={h.tautan}>panduan cara pesan</Link>{" "}
+            atau langsung hubungi kami di{" "}
+            <span style={{ whiteSpace: "nowrap" }}>{BUSINESS.phoneDisplay}</span>.
+          </p>
         </div>
+        <DaftarTanya faqs={FAQS} />
       </section>
 
       <JsonLd data={[localBusinessSchema, breadcrumbSchema(CRUMBS), faqSchema(FAQS)]} />

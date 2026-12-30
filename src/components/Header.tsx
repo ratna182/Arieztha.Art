@@ -5,7 +5,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { FOOTER_LINKS, NAV_LINKS } from "@/lib/business";
 import Icon from "@/components/Icon";
-import ThemeToggle from "@/components/ThemeToggle";
 import TombolWa from "@/components/malam/TombolWa";
 import s from "@/components/malam/malam.module.css";
 
@@ -39,8 +38,6 @@ export default function Header() {
             </Link>
           ))}
         </nav>
-        {/* Halaman depan punya satu tampilan, jadi mode gelap hanya untuk halaman lain. */}
-        {pathname !== "/" && <ThemeToggle overlay />}
         <TombolWa>Konsultasi</TombolWa>
         <button
           type="button"

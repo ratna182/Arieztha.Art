@@ -3,34 +3,10 @@
 import { useState } from "react";
 import Image from "next/image";
 import { FOTO_SEMENTARA, TEMA_SAMPUL } from "@/lib/produk";
-import SampulYasin, { UbinBintang } from "./SampulYasin";
+import SampulYasin from "./SampulYasin";
+import Sudut from "./Sudut";
 import TombolWa from "./TombolWa";
 import s from "./malam.module.css";
-
-function Sudut({ kanan = false }: { kanan?: boolean }) {
-  const id = kanan ? "sudut-kanan" : "sudut-kiri";
-  return (
-    <svg
-      className={`${s.sudut} ${kanan ? s.sudutKanan : ""}`}
-      viewBox="0 0 300 300"
-      aria-hidden="true"
-    >
-      <defs>
-        <pattern id={id} width="50" height="50" patternUnits="userSpaceOnUse">
-          <g transform="scale(1.389)">
-            <UbinBintang warna="#c68d73" />
-          </g>
-        </pattern>
-      </defs>
-      <path
-        d="M0 0H262A34 34 0 0 1 222 46 38 38 0 0 1 178 98 40 40 0 0 1 128 142 40 40 0 0 1 84 192 38 38 0 0 1 42 232 34 34 0 0 1 0 270Z"
-        fill={`url(#${id})`}
-        stroke="currentColor"
-        strokeWidth="3"
-      />
-    </svg>
-  );
-}
 
 const Label = () =>
   FOTO_SEMENTARA ? <span className={s.label}>Foto sementara</span> : null;
@@ -79,8 +55,8 @@ export default function PilihSampul() {
       </section>
 
       <section className={s.koleksi} id="koleksi">
-        <Sudut />
-        <Sudut kanan />
+        <Sudut id="sudut-kiri" className={s.sudut} />
+        <Sudut id="sudut-kanan" className={`${s.sudut} ${s.sudutKanan}`} />
         <div className={s.judul}>
           <h2>Pilih sampul, tulis namanya</h2>
           <p>
