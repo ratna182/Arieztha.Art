@@ -1,5 +1,5 @@
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://arieztha-art.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://ariezthaartpercetakan.com";
 
 export const SITE_NAME = "Arieztha.Art";
 

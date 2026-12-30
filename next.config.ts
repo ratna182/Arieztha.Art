@@ -6,6 +6,23 @@ const isPreviewDeployment =
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // Semua alamat lama menuju satu alamat resmi, dengan halaman yang sama.
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value:
+              "(?:www\\.ariezthaartpercetakan\\.com|arieztha-art\\.vrtx-lab\\.workers\\.dev)",
+          },
+        ],
+        destination: "https://ariezthaartpercetakan.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
