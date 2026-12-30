@@ -28,3 +28,7 @@ next-env.d.ts
 dev.log
 .vercel
 .env*
+
+# Hasil build Cloudflare
+/.open-next/
+/.wrangler/
