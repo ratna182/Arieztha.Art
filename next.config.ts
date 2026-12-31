@@ -21,6 +21,16 @@ const nextConfig: NextConfig = {
         destination: "https://ariezthaartpercetakan.com/:path*",
         permanent: true,
       },
+      // http:// ke https:// di domain resmi.
+      {
+        source: "/:path*",
+        has: [
+          { type: "host", value: "ariezthaartpercetakan\\.com" },
+          { type: "header", key: "x-forwarded-proto", value: "http" },
+        ],
+        destination: "https://ariezthaartpercetakan.com/:path*",
+        permanent: true,
+      },
     ];
   },
   async headers() {
