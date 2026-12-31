@@ -1,9 +1,6 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { BUSINESS } from "@/lib/business";
-
-const LOGO = `data:image/png;base64,${readFileSync(join(process.cwd(), "src/assets/logo-og.png")).toString("base64")}`;
+import { LOGO_OG } from "@/lib/logo-og";
 
 export const ogSize = { width: 1200, height: 630 };
 
@@ -35,7 +32,7 @@ export function ogImage({
         }}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={LOGO} alt="" width={538} height={120} />
+        <img src={LOGO_OG} alt="" width={538} height={120} />
 
         <div style={{ display: "flex", flexDirection: "column" }}>
           <span
