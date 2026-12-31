@@ -6,6 +6,17 @@ const isPreviewDeployment =
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // Alamat Vercel lama pindah ke domain resmi. Berkas verifikasi Google tetap terbuka.
+  async redirects() {
+    return [
+      {
+        source: "/:path((?!google[a-z0-9]+\\.html$).*)",
+        has: [{ type: "host", value: "arieztha-art\\.vercel\\.app" }],
+        destination: "https://ariezthaartpercetakan.com/:path",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
