@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { FOOTER_LINKS, NAV_LINKS } from "@/lib/business";
@@ -29,7 +30,14 @@ export default function Header() {
     <header id="top" className={s.kepala}>
       <div className={s.baris}>
         <Link href="/" className={s.merek}>
-          Arieztha.Art
+          <Image
+            src="/malam/logo-datar.webp"
+            alt="Arieztha Art Percetakan"
+            width={753}
+            height={168}
+            unoptimized
+            priority
+          />
         </Link>
         <nav aria-label="Navigasi utama" className={s.navigasi}>
           {NAV_LINKS.map((link) => (
@@ -38,7 +46,9 @@ export default function Header() {
             </Link>
           ))}
         </nav>
-        <TombolWa>Konsultasi</TombolWa>
+        <TombolWa>
+          <span className={s.tulisan}>Konsultasi</span>
+        </TombolWa>
         <button
           type="button"
           className={s.menuTombol}

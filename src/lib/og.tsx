@@ -1,5 +1,9 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { BUSINESS } from "@/lib/business";
+
+const LOGO = `data:image/png;base64,${readFileSync(join(process.cwd(), "src/assets/logo-og.png")).toString("base64")}`;
 
 export const ogSize = { width: 1200, height: 630 };
 
@@ -30,32 +34,8 @@ export function ogImage({
           fontFamily: "sans-serif",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
-          <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              width: 64,
-              height: 64,
-              borderRadius: 32,
-              background: "#dfb18f",
-              color: "#0b1729",
-              fontSize: 30,
-              fontWeight: 700,
-            }}
-          >
-            A
-          </div>
-          <div style={{ display: "flex", flexDirection: "column" }}>
-            <span style={{ fontSize: 30, fontWeight: 700 }}>
-              {BUSINESS.name}
-            </span>
-            <span style={{ fontSize: 20, color: "#eecbb5" }}>
-              Percetakan Yasin · Bekasi
-            </span>
-          </div>
-        </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={LOGO} alt="" width={538} height={120} />
 
         <div style={{ display: "flex", flexDirection: "column" }}>
           <span

@@ -39,7 +39,9 @@
 /* Header */
 .kepala { position: sticky; top: 0; z-index: 50; background: var(--mid); color: var(--ivory); border-bottom: 1px solid #c68d7355; }
 .baris { display: flex; align-items: center; gap: clamp(14px, 2.6vw, 40px); min-height: 78px; padding-inline: var(--tepi); }
-.merek { font: 400 1.75rem/1 var(--df); margin-right: auto; white-space: nowrap; text-decoration: none; }
+.merek { margin-right: auto; flex: none; }
+.merek img { display: block; width: auto; height: 56px; }
+.merekKaki img { display: block; width: 190px; height: auto; }
 .navigasi { display: flex; gap: clamp(18px, 2.4vw, 36px); }
 .navigasi a { padding: 12px 0; text-decoration: none; }
 .navigasi a:hover, .navigasi a[aria-current] { text-decoration: underline; text-decoration-color: var(--rose); text-underline-offset: 0.4em; }
@@ -173,11 +175,15 @@
   .ajakan::before { background: linear-gradient(#0b172900 34vw, var(--mid) 62vw), url("/malam/hero.webp") -62vw -34vw / 200vw no-repeat; }
   .ajakan .tombol { justify-self: start; }
   .kepala .tombol { padding-inline: 1.1em; }
-  .merek { font-size: 1.5rem; }
   .kakiTautan li:last-child { margin-left: 0; width: 100%; }
 }
+@media (max-width: 560px) {
+  .merek img { height: 44px; }
+  .kepala .tombol { width: 46px; padding: 0; justify-content: center; }
+  .kepala .tulisan { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
 @media (max-width: 380px) {
-  .merek { font-size: 1.3rem; }
+  .merek img { height: 36px; }
   .baris { gap: 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
