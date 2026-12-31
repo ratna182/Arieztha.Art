@@ -37,7 +37,7 @@ export interface ServiceData {
 export const YASIN_SERVICE: ServiceData = {
   slug: "/cetak-yasin",
   breadcrumb: "Cetak Yasin",
-  metaTitle: "Cetak Yasin Custom Bekasi | Arieztha.Art",
+  metaTitle: "Cetak Yasin Bekasi: Softcover & Hardcover | Arieztha.Art",
   metaDescription:
     "Cetak buku Yasin custom soft cover & hard cover di Bekasi. Cover foto almarhum, isi Yasin dan tahlil. Konsultasi desain via WhatsApp, buka 07.00–21.00.",
   eyebrow: "Soft cover · Hard cover · Cover foto",
@@ -165,7 +165,7 @@ export const YASIN_SERVICE: ServiceData = {
 export const KWITANSI_SERVICE: ServiceData = {
   slug: "/cetak-kwitansi",
   breadcrumb: "Cetak Kwitansi",
-  metaTitle: "Cetak Kwitansi Custom Bekasi | Arieztha.Art",
+  metaTitle: "Cetak Kwitansi Bekasi: Logo & Nomor Seri | Arieztha.Art",
   metaDescription:
     "Cetak kwitansi custom di Bekasi dengan logo, nomor seri, pilihan 2 ply dan 3 ply. Cocok untuk usaha, sekolah, dan organisasi. Konsultasi via WhatsApp.",
   eyebrow: "Custom logo · Nomor seri · 2/3 ply",
@@ -288,7 +288,7 @@ export const KWITANSI_SERVICE: ServiceData = {
 export const NOTA_SERVICE: ServiceData = {
   slug: "/cetak-nota",
   breadcrumb: "Cetak Nota",
-  metaTitle: "Cetak Nota NCR Bekasi | Arieztha.Art",
+  metaTitle: "Cetak Nota Bekasi: NCR 2 Ply & 3 Ply | Arieztha.Art",
   metaDescription:
     "Cetak nota NCR custom di Bekasi: nota kontan, nota 2 ply dan 3 ply dengan logo serta nomor seri. Cocok untuk toko dan usaha. Konsultasi via WhatsApp.",
   eyebrow: "Nota NCR · Nota kontan · Custom",

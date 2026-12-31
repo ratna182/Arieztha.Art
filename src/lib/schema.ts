@@ -9,6 +9,7 @@ import {
   waLink,
   WA_DEFAULT_MESSAGE,
 } from "@/lib/business";
+import { PRODUK, TEMA_SAMPUL } from "@/lib/produk";
 import { SERVICES, type ServiceData, type ServiceFaq } from "@/lib/services";
 
 export type JsonLdObject = Record<string, unknown>;
@@ -23,22 +24,31 @@ const AREA_SERVED = SERVICE_AREAS.map((name) => ({
   name,
 }));
 
+/** Nama lain yang dipakai di logo dan percakapan. */
+const NAMA_LAIN = [BUSINESS.name, "Arieztha Art Percetakan"];
+
+const tawaran = (name: string): JsonLdObject => ({
+  "@type": "Offer",
+  itemOffered: { "@type": "Service", name },
+});
+
 export const localBusinessSchema: JsonLdObject = {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "Store"],
   "@id": BUSINESS_ID,
   name: BUSINESS.fullName,
-  alternateName: BUSINESS.name,
+  alternateName: NAMA_LAIN,
   url: SITE_URL,
+  foundingDate: String(BUSINESS.since),
   description:
-    "Percetakan Yasin, nota, kwitansi, stempel, dan kebutuhan cetak lain di Jatirahayu, Kota Bekasi. Melayani pesanan custom dengan konsultasi via WhatsApp.",
+    "Percetakan di Jatirahayu, Kota Bekasi, untuk buku Yasin, nota, kwitansi, undangan, spanduk, stempel, dan kartu nama. Melayani pesanan custom dengan konsultasi via WhatsApp.",
   image: `${SITE_URL}/opengraph-image`,
   logo: `${SITE_URL}/icon.png`,
   telephone: BUSINESS.phone,
   hasMap: MAPS_PLACE_URL,
   address: {
     "@type": "PostalAddress",
-    streetAddress: BUSINESS.street,
+    streetAddress: `${BUSINESS.street}, ${BUSINESS.kelurahan}, ${BUSINESS.kecamatan}`,
     addressLocality: BUSINESS.city,
     addressRegion: BUSINESS.province,
     postalCode: BUSINESS.postalCode,
@@ -74,15 +84,16 @@ export const localBusinessSchema: JsonLdObject = {
         url: `${SITE_URL}${service.slug}`,
       },
     })),
-    {
-      "@type": "Offer",
-      itemOffered: {
-        "@type": "Service",
-        name: "Cetak stempel, undangan, dan kebutuhan cetak lain",
-        url: `${SITE_URL}/portofolio`,
-      },
-    },
   ],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Produk percetakan",
+    itemListElement: PRODUK.map((produk) => ({
+      "@type": "OfferCatalog",
+      name: produk.nama,
+      itemListElement: produk.isi.map(tawaran),
+    })),
+  },
 };
 
 export const organizationSchema: JsonLdObject = {
@@ -90,7 +101,7 @@ export const organizationSchema: JsonLdObject = {
   "@type": "Organization",
   "@id": ORGANIZATION_ID,
   name: BUSINESS.fullName,
-  alternateName: BUSINESS.name,
+  alternateName: NAMA_LAIN,
   url: SITE_URL,
   logo: `${SITE_URL}/icon.png`,
   sameAs: [MAPS_PLACE_URL, BUSINESS.whatsappProfileUrl],
@@ -109,6 +120,7 @@ export const websiteSchema: JsonLdObject = {
   "@id": WEBSITE_ID,
   url: SITE_URL,
   name: SITE_NAME,
+  alternateName: "Arieztha Art Percetakan",
   inLanguage: "id-ID",
   publisher: { "@id": ORGANIZATION_ID },
 };
@@ -117,7 +129,7 @@ export function serviceSchema(service: ServiceData): JsonLdObject {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    "@id": `${SITE_URL}${service.slug}/#service`,
+    "@id": `${SITE_URL}${service.slug}#service`,
     name: service.h1,
     description: service.metaDescription,
     serviceType: service.h1,
@@ -129,6 +141,13 @@ export function serviceSchema(service: ServiceData): JsonLdObject {
       serviceUrl: waLink(service.whatsappMessage),
       servicePhone: BUSINESS.phone,
     },
+    ...(service.slug === "/cetak-yasin" && {
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Jenis cover Yasin",
+        itemListElement: TEMA_SAMPUL.map((tema) => tawaran(tema.nama)),
+      },
+    }),
   };
 }
 

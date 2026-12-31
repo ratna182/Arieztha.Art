@@ -17,7 +17,7 @@ const CRUMBS = [
 
 export function generateMetadata(): Metadata {
   return pageMetadata({
-    title: "Tentang Arieztha.Art Percetakan Bekasi",
+    title: "Tentang Arieztha.Art, Percetakan Bekasi Sejak 2010",
     description:
       "Arieztha.Art Percetakan Yasin melayani cetak Yasin, kwitansi, dan nota custom di Jatirahayu, Kota Bekasi sejak 2010. Buka setiap hari 07.00–21.00.",
     path: "/tentang",

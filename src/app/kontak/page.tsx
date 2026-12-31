@@ -21,7 +21,7 @@ const CRUMBS = [
 
 export function generateMetadata(): Metadata {
   return pageMetadata({
-    title: "Kontak & Lokasi Percetakan Bekasi | Arieztha.Art",
+    title: "Alamat Percetakan Jatirahayu, Bekasi | Arieztha.Art",
     description:
       "Alamat Arieztha.Art: Jl. Raya Hankam No.72, Jatirahayu, Pondok Melati, Kota Bekasi. Buka setiap hari 07.00–21.00. Telepon, WhatsApp, dan petunjuk arah.",
     path: "/kontak",

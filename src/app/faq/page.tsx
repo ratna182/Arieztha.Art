@@ -74,7 +74,7 @@ const FAQS: ServiceFaq[] = [
 
 export function generateMetadata(): Metadata {
   return pageMetadata({
-    title: "FAQ Cetak Yasin, Nota & Kwitansi | Arieztha.Art",
+    title: "FAQ Cetak Yasin, Nota & Kwitansi Bekasi | Arieztha.Art",
     description:
       "Pertanyaan umum tentang cetak Yasin, nota, dan kwitansi di Arieztha.Art Bekasi: lokasi, waktu pengerjaan, jumlah ply, nomor seri, dan pengiriman.",
     path: "/faq",

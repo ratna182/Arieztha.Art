@@ -40,7 +40,7 @@ function GambarPembuka({ slug }: { slug: string }) {
       <div className={h.adegan}>
         <Image
           src="/malam/hero.webp"
-          alt=""
+          alt="Lentera, bunga lili, dan ukiran lengkung sebagai latar buku Yasin"
           fill
           priority
           sizes="(max-width: 860px) 200vw, 90vw"

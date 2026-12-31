@@ -44,7 +44,7 @@ export default function PilihSampul() {
         <div className={s.adegan}>
           <Image
             src="/malam/hero.webp"
-            alt=""
+            alt="Lentera, bunga lili, dan ukiran lengkung sebagai latar buku Yasin"
             fill
             priority
             sizes="(max-width: 860px) 232vw, (max-width: 1100px) 1100px, 100vw"

@@ -20,7 +20,7 @@ export function generateMetadata(): Metadata {
   return pageMetadata({
     title: "Portofolio Cetak Yasin & Nota Bekasi | Arieztha.Art",
     description:
-      "Lihat contoh rancangan dan jenis cetakan Arieztha.Art di Bekasi: buku Yasin custom, kwitansi, nota, stempel, dan undangan. Datang ke toko atau minta foto terbaru via WhatsApp.",
+      "Contoh rancangan dan jenis cetakan Arieztha.Art di Bekasi: buku Yasin, kwitansi, nota, stempel, dan undangan. Minta foto terbaru via WhatsApp.",
     path: "/portofolio",
   });
 }

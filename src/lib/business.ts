@@ -3,7 +3,7 @@ export const SITE_URL =
 
 export const SITE_NAME = "Arieztha.Art";
 
-export const LAST_CONTENT_UPDATE = "2026-11-03";
+export const LAST_CONTENT_UPDATE = "2026-12-31";
 
 export const BUSINESS = {
   name: "Arieztha.Art",
