@@ -24,7 +24,7 @@ import {
 import type { ServiceData } from "@/lib/services";
 
 const TEMA_PEMBUKA =
-  TEMA_SAMPUL.find((tema) => tema.id === "islami") ?? TEMA_SAMPUL[0];
+  TEMA_SAMPUL.find((tema) => tema.id === "hardcover-standar") ?? TEMA_SAMPUL[0];
 
 function GambarPembuka({ slug }: { slug: string }) {
   if (slug !== "/cetak-yasin") {
@@ -84,7 +84,7 @@ export default function ServiceTemplate({ data }: { data: ServiceData }) {
 
       {yasin && (
         <section className={h.bagian}>
-          <h2>Tema sampul</h2>
+          <h2>Pilihan jenis cover</h2>
           <p className={h.prosa}>
             Gambar di bawah adalah rancangan. Warna, motif, dan tulisannya bisa
             diubah bersama.

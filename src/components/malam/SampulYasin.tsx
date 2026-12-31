@@ -192,7 +192,7 @@ export default function SampulYasin({
             viewBox="0 0 280 400"
             preserveAspectRatio="none"
             role="img"
-            aria-label={`Sampul tema ${tema.nama}, ${tema.warna}`}
+            aria-label={`${tema.nama}, contoh warna ${tema.warna}`}
           >
             <defs>
               <linearGradient id={`${id}f`} gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="280" y2="400">

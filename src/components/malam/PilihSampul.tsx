@@ -20,7 +20,7 @@ export default function PilihSampul() {
   const nama = namaMentah.trim();
   const tahun = tahunMentah.trim();
   const pesan =
-    `Halo Arieztha.Art, saya mau pesan buku Yasin tema ${tema.nama} (${tema.warna})` +
+    `Halo Arieztha.Art, saya mau pesan ${tema.nama}` +
     `${nama ? `, nama di sampul: ${nama}` : ""}${tahun ? `, tahun: ${tahun}` : ""}.`;
 
   return (
@@ -58,15 +58,15 @@ export default function PilihSampul() {
         <Sudut id="sudut-kiri" className={s.sudut} />
         <Sudut id="sudut-kanan" className={`${s.sudut} ${s.sudutKanan}`} />
         <div className={s.judul}>
-          <h2>Pilih sampul, tulis namanya</h2>
+          <h2>PILIHAN JENIS COVER</h2>
           <p>
-            Beberapa tema sebagai titik awal. Warna, motif, dan tulisannya bisa
-            kita ubah bersama.
+            Pilih jenisnya, lalu tulis nama untuk melihat contohnya. Warna dan
+            motif di gambar hanya contoh.
           </p>
         </div>
 
         <fieldset className={s.tema}>
-          <legend>Tema sampul</legend>
+          <legend>Jenis cover</legend>
           {TEMA_SAMPUL.map((t) => (
             <label key={t.id}>
               <input
@@ -80,7 +80,7 @@ export default function PilihSampul() {
                 {t.foto ? (
                   <Image
                     src={t.foto}
-                    alt={`Buku Yasin tema ${t.nama}, ${t.warna}`}
+                    alt={`${t.nama}, contoh warna ${t.warna}`}
                     fill
                     sizes="(max-width: 860px) 50vw, (max-width: 1100px) 33vw, 17vw"
                   />
@@ -99,9 +99,7 @@ export default function PilihSampul() {
             <Label />
           </div>
           <form className={s.formulir} onSubmit={(e) => e.preventDefault()}>
-            <h3 aria-live="polite">
-              Tema {tema.nama}, {tema.warna}
-            </h3>
+            <h3 aria-live="polite">{tema.nama}</h3>
             <label htmlFor="nama-sampul">Nama di sampul</label>
             <input
               id="nama-sampul"
@@ -122,7 +120,7 @@ export default function PilihSampul() {
               value={tahunMentah}
               onChange={(e) => setTahun(e.target.value)}
             />
-            <TombolWa pesan={pesan}>Pesan sampul ini</TombolWa>
+            <TombolWa pesan={pesan}>Pesan cover ini</TombolWa>
             <p>
               Pilihan ini terkirim sebagai pesan WhatsApp. Harga kami balas
               setelah jumlahnya jelas.

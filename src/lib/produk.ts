@@ -1,7 +1,8 @@
 /**
  * DAFTAR PRODUK (Beranda, Cetak Yasin, Portofolio, Tentang)
  *
- * Menambah tema sampul: salin satu blok di TEMA_SAMPUL, ganti isinya.
+ * Menambah jenis cover: salin satu blok di TEMA_SAMPUL, ganti isinya.
+ * Warna dan motifnya hanya contoh gambar, bukan ciri jenis cover itu.
  * Menambah kategori: salin satu blok di PRODUK. Menambah jenis cetakan:
  * tambahkan namanya ke `isi`.
  * Tampilan menyesuaikan sendiri dengan jumlah produk.
@@ -16,7 +17,7 @@ export interface TemaSampul {
   /** Harus unik, huruf kecil tanpa spasi. */
   id: string;
   nama: string;
-  /** Muncul setelah nama tema dan di pesan WhatsApp. */
+  /** Warna contoh pada gambar. Tidak ikut di pesan WhatsApp. */
   warna: string;
   /** Warna dasar sampul (kode hex). */
   dasar: string;
@@ -33,15 +34,15 @@ export interface TemaSampul {
 
 export const TEMA_SAMPUL: TemaSampul[] = [
   {
-    id: "luxury",
-    nama: "Luxury",
+    id: "softcover-standar",
+    nama: "Yasin softcover standar",
     warna: "navy dan emas",
     dasar: "#10213d",
     motif: "sulur",
   },
   {
-    id: "floral",
-    nama: "Floral",
+    id: "softcover-custom",
+    nama: "Yasin softcover custom",
     warna: "gading dan bunga",
     dasar: "#f4eee4",
     motif: "bunga",
@@ -49,23 +50,23 @@ export const TEMA_SAMPUL: TemaSampul[] = [
     bunga: ["#d7dfea", "#a9bbd3", "#5f7698", "#8d9f83"],
   },
   {
-    id: "islami",
-    nama: "Islami",
+    id: "hardcover-standar",
+    nama: "Yasin hardcover standar",
     warna: "zamrud dan emas",
     dasar: "#0c3a30",
     motif: "bintang",
     masjid: true,
   },
   {
-    id: "classic",
-    nama: "Classic",
+    id: "hardcover-custom",
+    nama: "Yasin hardcover custom",
     warna: "marun dan emas",
     dasar: "#4d0f20",
     motif: "medali",
   },
   {
-    id: "aesthetic",
-    nama: "Aesthetic",
+    id: "hardcover-exclusive",
+    nama: "Yasin hardcover exclusive",
     warna: "merah muda dan bunga",
     dasar: "#f3dcd8",
     motif: "bunga",
@@ -73,8 +74,8 @@ export const TEMA_SAMPUL: TemaSampul[] = [
     bunga: ["#eeb7bb", "#dc8f98", "#a4505f", "#a3ab8c"],
   },
   {
-    id: "modern",
-    nama: "Modern",
+    id: "hardcover-busa",
+    nama: "Yasin hardcover busa",
     warna: "hitam dan emas",
     dasar: "#111214",
     motif: "roset",

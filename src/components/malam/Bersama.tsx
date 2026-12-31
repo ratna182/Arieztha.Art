@@ -18,7 +18,7 @@ export function DaftarTanya({ faqs }: { faqs: ServiceFaq[] }) {
   );
 }
 
-/** Semua tema dari lib/produk.ts. Tema baru muncul di sini dengan sendirinya. */
+/** Semua jenis cover dari lib/produk.ts. Jenis baru muncul di sini dengan sendirinya. */
 export function DaftarSampul() {
   return (
     <ul className={h.sampul}>
@@ -28,7 +28,7 @@ export function DaftarSampul() {
             {tema.foto ? (
               <Image
                 src={tema.foto}
-                alt={`Buku Yasin tema ${tema.nama}, ${tema.warna}`}
+                alt={`${tema.nama}, contoh warna ${tema.warna}`}
                 fill
                 sizes="(max-width: 860px) 50vw, 33vw"
               />
@@ -38,7 +38,7 @@ export function DaftarSampul() {
           </div>
           <p>
             <strong>{tema.nama}</strong>
-            {tema.warna}
+            Contoh warna {tema.warna}
           </p>
         </li>
       ))}
