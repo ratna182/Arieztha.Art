@@ -31,6 +31,13 @@ const nextConfig: NextConfig = {
         destination: "https://ariezthaartpercetakan.com/:path*",
         permanent: true,
       },
+      // Alamat Vercel lama. Berkas verifikasi Google tetap terbuka.
+      {
+        source: "/:path((?!google[a-z0-9]+\\.html$).*)",
+        has: [{ type: "host", value: "arieztha-art\\.vercel\\.app" }],
+        destination: "https://ariezthaartpercetakan.com/:path",
+        permanent: true,
+      },
     ];
   },
   async headers() {
