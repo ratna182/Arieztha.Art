@@ -9,6 +9,8 @@
  *
  * Foto bersifat opsional. Simpan file di folder public/produk, lalu isi
  * `foto` dengan alamatnya, misalnya "/produk/yasin-batik.webp".
+ * Foto sampul Yasin harus lurus dari depan, dipotong pas di tepi buku, rasio
+ * 4:5. Punggung, sudut miring, dan bayangan bukunya dibuat oleh web.
  */
 
 export type Motif = "sulur" | "bintang" | "bunga" | "medali" | "roset";
@@ -28,7 +30,7 @@ export interface TemaSampul {
   bunga?: [string, string, string, string];
   /** Menambah siluet masjid di bagian bawah sampul. */
   masjid?: boolean;
-  /** Foto hasil cetak asli untuk kartu pilihan, menggantikan gambar sampul. */
+  /** Foto sampul asli. Gambar contoh baru muncul saat pengunjung menulis nama. */
   foto?: string;
 }
 
@@ -36,49 +38,55 @@ export const TEMA_SAMPUL: TemaSampul[] = [
   {
     id: "softcover-standar",
     nama: "Yasin softcover standar",
-    warna: "navy dan emas",
-    dasar: "#10213d",
+    warna: "biru dan emas",
+    dasar: "#2f2b96",
     motif: "sulur",
+    foto: "/produk/yasin-softcover-biru-emas.webp",
   },
   {
     id: "softcover-custom",
     nama: "Yasin softcover custom",
-    warna: "gading dan bunga",
-    dasar: "#f4eee4",
+    warna: "krem, hijau, dan bunga",
+    dasar: "#e4decd",
     motif: "bunga",
     terang: true,
-    bunga: ["#d7dfea", "#a9bbd3", "#5f7698", "#8d9f83"],
+    bunga: ["#f3cfc6", "#e39c93", "#b0605c", "#4f7356"],
+    foto: "/produk/yasin-softcover-custom-foto.webp",
   },
   {
     id: "hardcover-standar",
     nama: "Yasin hardcover standar",
-    warna: "zamrud dan emas",
-    dasar: "#0c3a30",
+    warna: "toska dan emas",
+    dasar: "#0a6480",
     motif: "bintang",
     masjid: true,
+    foto: "/produk/yasin-hardcover-toska.webp",
   },
   {
     id: "hardcover-custom",
     nama: "Yasin hardcover custom",
-    warna: "marun dan emas",
-    dasar: "#4d0f20",
-    motif: "medali",
+    warna: "biru muda dan bunga",
+    dasar: "#b4c9ea",
+    motif: "bunga",
+    terang: true,
+    bunga: ["#d3e0f5", "#8fb0e0", "#3f62a8", "#b08a52"],
+    foto: "/produk/yasin-hardcover-custom-foto.webp",
   },
   {
     id: "hardcover-exclusive",
     nama: "Yasin hardcover exclusive",
-    warna: "merah muda dan bunga",
-    dasar: "#f3dcd8",
-    motif: "bunga",
-    terang: true,
-    bunga: ["#eeb7bb", "#dc8f98", "#a4505f", "#a3ab8c"],
+    warna: "ungu bludru dan emas",
+    dasar: "#2a1257",
+    motif: "medali",
+    foto: "/produk/yasin-hardcover-bludru-ungu.webp",
   },
   {
     id: "hardcover-busa",
     nama: "Yasin hardcover busa",
-    warna: "hitam dan emas",
-    dasar: "#111214",
+    warna: "merah dan emas",
+    dasar: "#97283f",
     motif: "roset",
+    foto: "/produk/yasin-hardcover-busa-merah.webp",
   },
 ];
 

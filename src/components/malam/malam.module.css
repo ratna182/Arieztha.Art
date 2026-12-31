@@ -71,6 +71,8 @@
 .badan { position: absolute; inset: 0; transform-style: preserve-3d; transform: rotateY(19deg); transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1); }
 .muka, .punggung { position: absolute; top: 0; bottom: 0; left: 0; }
 .muka { width: 100%; background: var(--dasar); border-radius: 0 2px 2px 0; will-change: transform; }
+.bukuFoto { aspect-ratio: 4 / 5; }
+.muka img { object-fit: cover; border-radius: 0 2px 2px 0; }
 .muka svg { width: 100%; height: 100%; border-radius: 0 2px 2px 0; }
 .punggung { width: 11cqw; transform-origin: left; transform: rotateY(90deg); background: var(--dasar); }
 .punggung::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #0003, #000a), repeating-linear-gradient(transparent 0 7%, var(--foil) 7% 7.5%, transparent 7.5% 8.2%, var(--foil) 8.2% 8.5%, transparent 8.5% 91.5%); }
@@ -88,7 +90,6 @@
 .tema label:has(:checked) { box-shadow: 0 0 0 3px var(--tembaga); }
 .tema label:has(:focus-visible) { outline: 2px solid var(--ink); outline-offset: 5px; }
 .panggung { position: relative; aspect-ratio: 1 / 1.06; background: url("/malam/latar-sampul.webp") 50% 100% / 118%; }
-.panggung > img { object-fit: cover; }
 .bukuKartu { position: absolute; width: 58%; left: 24%; bottom: 11%; }
 .bukuKartu::before, .bukuBesar::before { background: #3a2a1d8c; filter: blur(6px); }
 .tema label:hover .badan { transform: rotateY(6deg); }

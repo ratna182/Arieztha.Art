@@ -43,7 +43,7 @@ export default function PortofolioPage() {
       <section className={h.bagian}>
         <h2>Rancangan sampul Yasin</h2>
         <p className={h.prosa}>
-          Ini gambar rancangan, bukan foto hasil cetak. Untuk melihat bahan,
+          Ini foto sampul hasil cetak kami. Untuk melihat bahan,
           jilid, dan contoh lain secara langsung, silakan datang ke toko kami
           ({BUSINESS.landmark}).
         </p>

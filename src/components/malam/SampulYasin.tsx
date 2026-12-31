@@ -1,4 +1,5 @@
 import { useId } from "react";
+import Image from "next/image";
 import type { TemaSampul } from "@/lib/produk";
 import s from "./malam.module.css";
 
@@ -179,6 +180,23 @@ export default function SampulYasin({
   const berbingkai = tema.motif === "sulur" || tema.motif === "bintang";
   const berpusat = tema.motif === "medali" || tema.motif === "roset";
   const ubin = tema.motif === "sulur" ? 34 : 36;
+  const keterangan = `${tema.nama}, contoh warna ${tema.warna}`;
+
+  if (tema.foto && !nama && !tahun) {
+    return (
+      <div
+        className={`${s.buku} ${s.bukuFoto} ${className}`}
+        style={{ "--dasar": tema.dasar, "--foil": "transparent" } as React.CSSProperties}
+      >
+        <div className={s.badan}>
+          <div className={s.punggung} />
+          <div className={s.muka}>
+            <Image src={tema.foto} alt={keterangan} fill sizes="(max-width: 860px) 55vw, 400px" />
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div
@@ -192,7 +210,7 @@ export default function SampulYasin({
             viewBox="0 0 280 400"
             preserveAspectRatio="none"
             role="img"
-            aria-label={`${tema.nama}, contoh warna ${tema.warna}`}
+            aria-label={keterangan}
           >
             <defs>
               <linearGradient id={`${id}f`} gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="280" y2="400">
