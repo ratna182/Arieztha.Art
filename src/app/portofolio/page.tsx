@@ -29,8 +29,8 @@ export default function PortofolioPage() {
   return (
     <main id="main" className={`${s.malam} ${h.halaman}`}>
       <PageIntro
-        title="Portofolio Percetakan di Bekasi"
-        description="Setiap pesanan dikerjakan sesuai spesifikasi pelanggan. Di bawah ini contoh rancangan sampul dan jenis cetakan kami. Foto hasil cetak terbaru bisa diminta lewat WhatsApp."
+        title="Hasil Cetak Kami"
+        description="Buku Yasin dan cetakan lain yang kami kerjakan di Bekasi, sesuai permintaan setiap pelanggan. Foto terbaru bisa diminta lewat WhatsApp."
         crumbs={CRUMBS}
       >
         <div className={h.aksi}>

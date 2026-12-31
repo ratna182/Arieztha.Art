@@ -34,24 +34,15 @@ export interface TemaSampul {
   foto?: string;
 }
 
+/** Yang pertama tampil di gambar pembuka beranda. */
 export const TEMA_SAMPUL: TemaSampul[] = [
   {
-    id: "softcover-standar",
-    nama: "Yasin softcover standar",
-    warna: "biru dan emas",
-    dasar: "#2f2b96",
-    motif: "sulur",
-    foto: "/produk/yasin-softcover-biru-emas.webp",
-  },
-  {
-    id: "softcover-custom",
-    nama: "Yasin softcover custom",
-    warna: "krem, hijau, dan bunga",
-    dasar: "#e4decd",
-    motif: "bunga",
-    terang: true,
-    bunga: ["#f3cfc6", "#e39c93", "#b0605c", "#4f7356"],
-    foto: "/produk/yasin-softcover-custom-foto.webp",
+    id: "hardcover-busa",
+    nama: "Yasin hardcover busa",
+    warna: "merah dan emas",
+    dasar: "#97283f",
+    motif: "roset",
+    foto: "/produk/yasin-hardcover-busa-merah.webp",
   },
   {
     id: "hardcover-standar",
@@ -81,12 +72,22 @@ export const TEMA_SAMPUL: TemaSampul[] = [
     foto: "/produk/yasin-hardcover-bludru-ungu.webp",
   },
   {
-    id: "hardcover-busa",
-    nama: "Yasin hardcover busa",
-    warna: "merah dan emas",
-    dasar: "#97283f",
-    motif: "roset",
-    foto: "/produk/yasin-hardcover-busa-merah.webp",
+    id: "softcover-standar",
+    nama: "Yasin softcover standar",
+    warna: "biru dan emas",
+    dasar: "#2f2b96",
+    motif: "sulur",
+    foto: "/produk/yasin-softcover-biru-emas.webp",
+  },
+  {
+    id: "softcover-custom",
+    nama: "Yasin softcover custom",
+    warna: "krem, hijau, dan bunga",
+    dasar: "#e4decd",
+    motif: "bunga",
+    terang: true,
+    bunga: ["#f3cfc6", "#e39c93", "#b0605c", "#4f7356"],
+    foto: "/produk/yasin-softcover-custom-foto.webp",
   },
 ];
 
