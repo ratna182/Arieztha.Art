@@ -161,6 +161,33 @@ function Medali() {
 
 const BUNGA_BAWAAN = ["#eeb7bb", "#dc8f98", "#a4505f", "#a3ab8c"];
 
+/** Foto sampul asli di badan buku 3D. */
+export function BukuFoto({
+  foto,
+  dasar,
+  alt,
+  className = "",
+}: {
+  foto: string;
+  dasar: string;
+  alt: string;
+  className?: string;
+}) {
+  return (
+    <div
+      className={`${s.buku} ${s.bukuFoto} ${className}`}
+      style={{ "--dasar": dasar, "--foil": "transparent" } as React.CSSProperties}
+    >
+      <div className={s.badan}>
+        <div className={s.punggung} />
+        <div className={s.muka}>
+          <Image src={foto} alt={alt} fill sizes="(max-width: 860px) 55vw, 400px" />
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export default function SampulYasin({
   tema,
   nama,
@@ -184,17 +211,7 @@ export default function SampulYasin({
 
   if (tema.foto && !nama && !tahun) {
     return (
-      <div
-        className={`${s.buku} ${s.bukuFoto} ${className}`}
-        style={{ "--dasar": tema.dasar, "--foil": "transparent" } as React.CSSProperties}
-      >
-        <div className={s.badan}>
-          <div className={s.punggung} />
-          <div className={s.muka}>
-            <Image src={tema.foto} alt={keterangan} fill sizes="(max-width: 860px) 55vw, 400px" />
-          </div>
-        </div>
-      </div>
+      <BukuFoto foto={tema.foto} dasar={tema.dasar} alt={keterangan} className={className} />
     );
   }
 

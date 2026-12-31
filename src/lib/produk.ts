@@ -177,5 +177,35 @@ export const PRODUK: Produk[] = [
   },
 ];
 
+/**
+ * GALERI (Portofolio). Menambah foto: simpan di public/portofolio, lalu salin
+ * satu baris. Foto SAMPUL_JADI mengikuti aturan foto sampul di atas, `dasar`
+ * adalah warna punggung bukunya. Foto PESANAN_JADI cukup persegi.
+ * Jangan pasang nama atau foto almarhum tanpa izin keluarga.
+ */
+export const SAMPUL_JADI = [
+  { nama: "Merah bludru", dasar: "#7d1015", foto: "/portofolio/yasin-bludru-merah.webp" },
+  { nama: "Hijau bludru", dasar: "#0f2f1c", foto: "/portofolio/yasin-bludru-hijau.webp" },
+  { nama: "Ungu dan emas", dasar: "#1d1230", foto: "/portofolio/yasin-bludru-ungu-emas.webp" },
+  { nama: "Navy dan emas", dasar: "#1a2a44", foto: "/portofolio/yasin-navy-emas.webp" },
+  { nama: "Toska dan emas", dasar: "#1d5a62", foto: "/portofolio/yasin-tosca-emas.webp" },
+  { nama: "Abu-abu dan emas", dasar: "#6b6459", foto: "/portofolio/yasin-abu-emas.webp" },
+  { nama: "Emas", dasar: "#a97645", foto: "/portofolio/yasin-emas.webp" },
+  { nama: "Busa emas", dasar: "#987036", foto: "/portofolio/yasin-busa-emas.webp" },
+  { nama: "Mozaik hitam", dasar: "#262523", foto: "/portofolio/yasin-mozaik-hitam.webp" },
+  { nama: "Mozaik putih", dasar: "#b5b4ba", foto: "/portofolio/yasin-mozaik-putih.webp" },
+  { nama: "Mozaik biru", dasar: "#1e1f6d", foto: "/portofolio/yasin-mozaik-biru.webp" },
+  { nama: "Mozaik krem dan bunga", dasar: "#af9f85", foto: "/portofolio/yasin-mozaik-krem-bunga.webp" },
+];
+
+export const PESANAN_JADI = [
+  { nama: "Pesanan warna toska", foto: "/portofolio/yasin-pesanan-biru-toska.webp" },
+  { nama: "Pesanan emas dan toska", foto: "/portofolio/yasin-tumpukan-emas-toska.webp" },
+  { nama: "Pesanan sampul mozaik", foto: "/portofolio/yasin-pesanan-mozaik.webp" },
+  { nama: "Kemasan mika, pita, dan tasbih", foto: "/portofolio/yasin-kemasan-mika-tasbih.webp" },
+  { nama: "Kemasan kantong tile", foto: "/portofolio/yasin-kemasan-kain-tile.webp" },
+  { nama: "Kemasan kantong serut", foto: "/portofolio/yasin-kemasan-serut.webp" },
+];
+
 /** Ubah ke false setelah foto latar diganti dengan foto asli toko. */
 export const FOTO_SEMENTARA = true;

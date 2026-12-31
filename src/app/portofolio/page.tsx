@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
 import TombolWa from "@/components/malam/TombolWa";
-import { DaftarSampul } from "@/components/malam/Bersama";
+import { DaftarSampul, GaleriPesanan, GaleriSampul } from "@/components/malam/Bersama";
 import DaftarProduk from "@/components/malam/DaftarProduk";
 import h from "@/components/malam/halaman.module.css";
 import s from "@/components/malam/malam.module.css";
@@ -53,6 +53,20 @@ export default function PortofolioPage() {
             Lihat layanan cetak Yasin
           </Link>
         </div>
+      </section>
+
+      <section className={`${h.bagian} ${h.putih}`}>
+        <h2>Hasil cetak buku Yasin</h2>
+        <p className={h.prosa}>
+          Sebagian sampul yang sudah kami kerjakan. Warna dan bahannya bisa
+          disesuaikan.
+        </p>
+        <GaleriSampul />
+      </section>
+
+      <section className={h.bagian}>
+        <h2>Pesanan dan kemasan</h2>
+        <GaleriPesanan />
       </section>
 
       <section className={`${h.bagian} ${h.putih}`}>
