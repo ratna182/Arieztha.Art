@@ -23,7 +23,7 @@ Contoh yang bisa disesuaikan, tanpa klaim berlebihan:
 > dan hard cover dengan cover foto, kwitansi custom dengan logo dan nomor seri,
 > serta nota NCR 2 ply dan 3 ply untuk usaha. Tersedia juga stempel, undangan,
 > kartu nama, ID card, mug custom, dan kebutuhan cetak lain. Konsultasi desain
-> dapat dilakukan melalui WhatsApp. Buka setiap hari pukul 07.00–21.00 WIB.
+> dapat dilakukan melalui WhatsApp. Buka 24 jam setiap hari.
 
 ### Atribut
 - Buka setiap hari
@@ -46,7 +46,7 @@ Setiap item diberi deskripsi singkat dan tautan ke halaman terkait:
 - Website: beranda dengan UTM
   `https://<domain>/?utm_source=google&utm_medium=organic&utm_campaign=gbp`
 - Tombol WhatsApp: `https://wa.me/6289529697927`
-- Jam buka: setiap hari 07.00–21.00
+- Jam buka: 24 jam setiap hari
 
 ### Area layanan
 Isi hanya area yang benar-benar dilayani. Prioritaskan Kota Bekasi dan

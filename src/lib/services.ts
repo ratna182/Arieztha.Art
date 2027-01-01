@@ -39,7 +39,7 @@ export const YASIN_SERVICE: ServiceData = {
   breadcrumb: "Cetak Yasin",
   metaTitle: "Cetak Yasin Bekasi: Softcover & Hardcover | Arieztha.Art",
   metaDescription:
-    "Cetak buku Yasin custom soft cover & hard cover di Bekasi. Cover foto almarhum, isi Yasin dan tahlil. Konsultasi desain via WhatsApp, buka 07.00–21.00.",
+    "Cetak buku Yasin custom soft cover & hard cover di Bekasi. Cover foto almarhum, isi Yasin dan tahlil. Konsultasi desain via WhatsApp, buka 24 jam.",
   eyebrow: "Soft cover · Hard cover · Cover foto",
   h1: "Cetak Buku Yasin Custom di Bekasi",
   intro:

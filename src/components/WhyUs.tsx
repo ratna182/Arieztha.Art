@@ -18,9 +18,9 @@ const REASONS = [
   },
   {
     label: "Buka",
-    value: 14,
+    value: 24,
     suffix: " Jam",
-    description: "Setiap hari 07.00–21.00 WIB, termasuk kebutuhan mendadak.",
+    description: "Setiap hari, termasuk kebutuhan mendadak.",
     icon: "clock",
   },
   {

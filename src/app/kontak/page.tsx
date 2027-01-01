@@ -23,7 +23,7 @@ export function generateMetadata(): Metadata {
   return pageMetadata({
     title: "Alamat Percetakan Jatirahayu, Bekasi | Arieztha.Art",
     description:
-      "Alamat Arieztha.Art: Jl. Raya Hankam No.72, Jatirahayu, Pondok Melati, Kota Bekasi. Buka setiap hari 07.00–21.00. Telepon, WhatsApp, dan petunjuk arah.",
+      "Alamat Arieztha.Art: Jl. Raya Hankam No.72, Jatirahayu, Pondok Melati, Kota Bekasi. Buka 24 jam setiap hari. Telepon, WhatsApp, dan petunjuk arah.",
     path: "/kontak",
   });
 }
@@ -33,7 +33,7 @@ export default function KontakPage() {
     <main id="main" className={`${s.malam} ${h.halaman}`}>
       <PageIntro
         title="Hubungi Arieztha.Art di Bekasi"
-        description="Datang langsung ke toko atau hubungi kami lebih dulu. Kami membalas WhatsApp pada jam operasional, setiap hari 07.00–21.00 WIB."
+        description="Datang langsung ke toko atau hubungi kami lebih dulu. Kami membalas WhatsApp 24 jam setiap hari."
         crumbs={CRUMBS}
       >
         <div className={h.aksi}>

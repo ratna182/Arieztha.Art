@@ -23,7 +23,7 @@ export default function Footer() {
           </a>
         </address>
         <p>
-          Buka setiap hari, 07.00–21.00.
+          Buka 24 jam setiap hari.
           <br />
           <a href={`tel:${BUSINESS.phone}`}>{BUSINESS.phoneDisplay}</a>
         </p>

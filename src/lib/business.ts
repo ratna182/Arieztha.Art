@@ -3,7 +3,7 @@ export const SITE_URL =
 
 export const SITE_NAME = "Arieztha.Art";
 
-export const LAST_CONTENT_UPDATE = "2026-12-31";
+export const LAST_CONTENT_UPDATE = "2027-01-01";
 
 export const BUSINESS = {
   name: "Arieztha.Art",
@@ -24,12 +24,12 @@ export const BUSINESS = {
   landmark: "Samping SMA Hutama, Jatirahayu",
   addressLine:
     "Jl. Raya Hankam No.72, RT.003/RW.006, Jatirahayu, Pondok Melati, Kota Bekasi, Jawa Barat 17414",
-  hours: "Setiap hari, 07.00–21.00 WIB",
-  hoursShort: "07.00–21.00 setiap hari",
-  opens: "07:00",
-  closes: "21:00",
+  hours: "Setiap hari, 24 jam",
+  hoursShort: "24 jam setiap hari",
+  opens: "00:00",
+  closes: "23:59",
   rating: 5.0,
-  reviewCount: 132,
+  reviewCount: 266,
   categories: [
     "Print, TV, Radio and Outdoor Advertising Service",
     "Event Service",

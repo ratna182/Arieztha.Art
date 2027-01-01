@@ -58,11 +58,10 @@ sinyal di atas fold halaman `/cetak-yasin`:
 
 1. "Bisa dikerjakan cepat" + estimasi dikonfirmasi via WhatsApp.
 2. Tombol WhatsApp langsung dengan pesan terisi.
-3. Jam buka nyata (setiap hari 07.00–21.00) dan lokasi.
+3. Jam buka nyata (24 jam setiap hari) dan lokasi.
 4. Nomor telepon yang bisa diklik (`tel:`).
 
 ## Keyword yang sengaja tidak ditarget
 
 - "percetakan termurah Bekasi" — klaim harga tidak bisa dibuktikan.
-- "percetakan 24 jam" — GBP menunjukkan 07.00–21.00, bukan 24 jam.
 - Nama kecamatan di luar area layanan nyata — hindari doorway/spam lokal.

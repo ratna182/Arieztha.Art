@@ -46,7 +46,7 @@ export function generateMetadata(): Metadata {
   return pageMetadata({
     title: "Cara Pesan Cetak di Bekasi | Arieztha.Art",
     description:
-      "Panduan memesan cetak Yasin, kwitansi, dan nota di Arieztha.Art Bekasi. Kirim spesifikasi via WhatsApp, cek desain, lalu produksi. Buka 07.00–21.00.",
+      "Panduan memesan cetak Yasin, kwitansi, dan nota di Arieztha.Art Bekasi. Kirim spesifikasi via WhatsApp, cek desain, lalu produksi. Buka 24 jam.",
     path: "/cara-pesan",
   });
 }

@@ -3,7 +3,7 @@ import { BUSINESS, SITE_URL, SITE_NAME } from "@/lib/business";
 
 const DEFAULT_TITLE = "Percetakan Bekasi: Yasin, Nota, Undangan | Arieztha.Art";
 const DEFAULT_DESCRIPTION =
-  "Percetakan di Jatirahayu, Pondok Melati, Bekasi. Cetak buku Yasin, nota, kwitansi, undangan, stempel, dan spanduk. Buka setiap hari 07.00–21.00.";
+  "Percetakan di Jatirahayu, Pondok Melati, Bekasi. Cetak buku Yasin, nota, kwitansi, undangan, stempel, dan spanduk. Buka 24 jam setiap hari.";
 
 export const rootMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),

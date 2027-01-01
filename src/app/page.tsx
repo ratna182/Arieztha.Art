@@ -12,7 +12,7 @@ export function generateMetadata(): Metadata {
   return pageMetadata({
     title: "Percetakan Bekasi: Yasin, Nota, Undangan | Arieztha.Art",
     description:
-      "Percetakan di Jatirahayu, Pondok Melati, Bekasi. Cetak buku Yasin, nota, kwitansi, undangan, stempel, dan spanduk. Buka setiap hari 07.00–21.00.",
+      "Percetakan di Jatirahayu, Pondok Melati, Bekasi. Cetak buku Yasin, nota, kwitansi, undangan, stempel, dan spanduk. Buka 24 jam setiap hari.",
     path: "/",
   });
 }
