@@ -77,16 +77,7 @@ export default function PilihSampul() {
                 onChange={() => setTemaId(t.id)}
               />
               <div className={s.panggung}>
-                {t.foto ? (
-                  <Image
-                    src={t.foto}
-                    alt={`${t.nama}, contoh warna ${t.warna}`}
-                    fill
-                    sizes="(max-width: 860px) 50vw, (max-width: 1100px) 33vw, 17vw"
-                  />
-                ) : (
-                  <SampulYasin tema={t} className={s.bukuKartu} />
-                )}
+                <SampulYasin tema={t} className={s.bukuKartu} />
               </div>
               <span className={s.namaTema}>{t.nama}</span>
             </label>

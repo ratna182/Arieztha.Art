@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import PageIntro from "@/components/PageIntro";
 import TombolWa from "@/components/malam/TombolWa";
-import { DaftarSampul } from "@/components/malam/Bersama";
+import { DaftarSampul, GaleriPesanan, GaleriSampul } from "@/components/malam/Bersama";
 import DaftarProduk from "@/components/malam/DaftarProduk";
 import h from "@/components/malam/halaman.module.css";
 import s from "@/components/malam/malam.module.css";
@@ -29,8 +29,8 @@ export default function PortofolioPage() {
   return (
     <main id="main" className={`${s.malam} ${h.halaman}`}>
       <PageIntro
-        title="Portofolio Percetakan di Bekasi"
-        description="Setiap pesanan dikerjakan sesuai spesifikasi pelanggan. Di bawah ini contoh rancangan sampul dan jenis cetakan kami. Foto hasil cetak terbaru bisa diminta lewat WhatsApp."
+        title="Hasil Cetak Kami"
+        description="Buku Yasin dan cetakan lain yang kami kerjakan di Bekasi, sesuai permintaan setiap pelanggan. Foto terbaru bisa diminta lewat WhatsApp."
         crumbs={CRUMBS}
       >
         <div className={h.aksi}>
@@ -43,7 +43,7 @@ export default function PortofolioPage() {
       <section className={h.bagian}>
         <h2>Rancangan sampul Yasin</h2>
         <p className={h.prosa}>
-          Ini gambar rancangan, bukan foto hasil cetak. Untuk melihat bahan,
+          Ini foto sampul hasil cetak kami. Untuk melihat bahan,
           jilid, dan contoh lain secara langsung, silakan datang ke toko kami
           ({BUSINESS.landmark}).
         </p>
@@ -53,6 +53,20 @@ export default function PortofolioPage() {
             Lihat layanan cetak Yasin
           </Link>
         </div>
+      </section>
+
+      <section className={`${h.bagian} ${h.putih}`}>
+        <h2>Hasil cetak buku Yasin</h2>
+        <p className={h.prosa}>
+          Sebagian sampul yang sudah kami kerjakan. Warna dan bahannya bisa
+          disesuaikan.
+        </p>
+        <GaleriSampul />
+      </section>
+
+      <section className={h.bagian}>
+        <h2>Pesanan dan kemasan</h2>
+        <GaleriPesanan />
       </section>
 
       <section className={`${h.bagian} ${h.putih}`}>

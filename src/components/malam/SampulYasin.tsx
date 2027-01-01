@@ -1,4 +1,5 @@
 import { useId } from "react";
+import Image from "next/image";
 import type { TemaSampul } from "@/lib/produk";
 import s from "./malam.module.css";
 
@@ -160,6 +161,33 @@ function Medali() {
 
 const BUNGA_BAWAAN = ["#eeb7bb", "#dc8f98", "#a4505f", "#a3ab8c"];
 
+/** Foto sampul asli di badan buku 3D. */
+export function BukuFoto({
+  foto,
+  dasar,
+  alt,
+  className = "",
+}: {
+  foto: string;
+  dasar: string;
+  alt: string;
+  className?: string;
+}) {
+  return (
+    <div
+      className={`${s.buku} ${s.bukuFoto} ${className}`}
+      style={{ "--dasar": dasar, "--foil": "transparent" } as React.CSSProperties}
+    >
+      <div className={s.badan}>
+        <div className={s.punggung} />
+        <div className={s.muka}>
+          <Image src={foto} alt={alt} fill sizes="(max-width: 860px) 55vw, 400px" />
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export default function SampulYasin({
   tema,
   nama,
@@ -179,6 +207,13 @@ export default function SampulYasin({
   const berbingkai = tema.motif === "sulur" || tema.motif === "bintang";
   const berpusat = tema.motif === "medali" || tema.motif === "roset";
   const ubin = tema.motif === "sulur" ? 34 : 36;
+  const keterangan = `${tema.nama}, contoh warna ${tema.warna}`;
+
+  if (tema.foto && !nama && !tahun) {
+    return (
+      <BukuFoto foto={tema.foto} dasar={tema.dasar} alt={keterangan} className={className} />
+    );
+  }
 
   return (
     <div
@@ -192,7 +227,7 @@ export default function SampulYasin({
             viewBox="0 0 280 400"
             preserveAspectRatio="none"
             role="img"
-            aria-label={`${tema.nama}, contoh warna ${tema.warna}`}
+            aria-label={keterangan}
           >
             <defs>
               <linearGradient id={`${id}f`} gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="280" y2="400">

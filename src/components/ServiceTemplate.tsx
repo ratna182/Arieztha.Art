@@ -14,7 +14,7 @@ import {
   MAPS_PLACE_URL,
   SERVICE_AREA_LABEL,
 } from "@/lib/business";
-import { FOTO_SEMENTARA, TEMA_SAMPUL } from "@/lib/produk";
+import { FOTO_SEMENTARA, TEMA_SAMPUL, type TemaSampul } from "@/lib/produk";
 import {
   breadcrumbSchema,
   faqSchema,
@@ -23,8 +23,13 @@ import {
 } from "@/lib/schema";
 import type { ServiceData } from "@/lib/services";
 
-const TEMA_PEMBUKA =
-  TEMA_SAMPUL.find((tema) => tema.id === "hardcover-standar") ?? TEMA_SAMPUL[0];
+const TEMA_PEMBUKA: TemaSampul = {
+  ...TEMA_SAMPUL[0],
+  nama: "Yasin hardcover",
+  warna: "krem dan mozaik",
+  dasar: "#cfc0a6",
+  foto: "/produk/yasin-hardcover-mozaik-krem.webp",
+};
 
 function GambarPembuka({ slug }: { slug: string }) {
   if (slug !== "/cetak-yasin") {
@@ -86,7 +91,7 @@ export default function ServiceTemplate({ data }: { data: ServiceData }) {
         <section className={h.bagian}>
           <h2>Pilihan jenis cover</h2>
           <p className={h.prosa}>
-            Gambar di bawah adalah rancangan. Warna, motif, dan tulisannya bisa
+            Foto di bawah adalah contoh hasil cetak. Warna, motif, dan tulisannya bisa
             diubah bersama.
           </p>
           <DaftarSampul />
